@@ -5,3 +5,4 @@ int main(void) {
     return 0;
 }
 // update from dev2
+// bug_fix1: verified exit code
